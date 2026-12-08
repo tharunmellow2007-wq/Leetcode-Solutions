@@ -1,11 +1,11 @@
 class Solution {
     public int maximumPossibleSize(int[] nums) {
         int n=nums.length;
-        int count=1;int ref=nums[0];
-        for(int i=1;i<n;i++){
-            if(ref<=nums[i]){
+        int count=0;int ref=nums[0];
+        for(int num:nums){
+            if(ref<=num){
                 count++;
-                ref=nums[i];
+                ref=num;
             }
         }
         return count;
