@@ -8,7 +8,6 @@ class Solution {
                 if(a>fir){
                     sec=fir;
                     fir=a;
-                    System.out.println(fir);
                 }
                 else if(a>sec && a!=fir){
                     sec=a;
